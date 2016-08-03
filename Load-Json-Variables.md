@@ -1,1 +1,1 @@
-This task is very similar to native copy task. It uses micromatch to perform exclusions in a gulp like style.
+This task load a json file and expands values as build variables
