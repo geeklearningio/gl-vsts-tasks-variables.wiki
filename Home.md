@@ -20,3 +20,6 @@ By definition, this prerelease extension could introduce breaking changes, or co
 ## Tasks included
 
 * **[Load JSON Variables](https://github.com/geeklearningio/gl-vsts-tasks-variables/wiki/Load-JSON-Variables)**: Load variables from a JSON file
+* **[Load YAML Variables](https://github.com/geeklearningio/gl-vsts-tasks-variables/wiki/Load-YAML-Variables)**: Load variables from a YAML file
+* **[Load XML Variables](https://github.com/geeklearningio/gl-vsts-tasks-variables/wiki/Load-XML-Variables)**: Load variables from a XML file using jxon.
+* **[Load PLIST Variables](https://github.com/geeklearningio/gl-vsts-tasks-variables/wiki/Load-PLIST-Variables)**: Load variables from a PLIST file
